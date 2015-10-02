@@ -2,7 +2,7 @@
 
 ***
 Strings pesquisadas / locais
-object recognition techniques - IEE
+* object recognition techniques - IEE
 
 
 <table width="100%">
