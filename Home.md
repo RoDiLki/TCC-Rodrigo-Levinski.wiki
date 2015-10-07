@@ -31,7 +31,7 @@ Strings pesquisadas / locais
       <td>IEEE</td>
       <td><a href="http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=5457542&newsearch=true&queryText=object%20recognition%20techniques">LINK</a></td>
       <td><a href="https://github.com/RoDiLki/TCC-Rodrigo-Levinski/blob/master/Bibliografia/Scaling%20Object%20Recognition_%20Benchmark%20of%20Current%20State%20of%20the%20Art%20Techniques.pdf">PDF</a></td>
-      <td></td>
+      <td><a href="https://github.com/RoDiLki/TCC-Rodrigo-Levinski/wiki/Scaling-Object-Recognition:-Benchmark-of-Current-State-of-the-Art-Techniques---RESENHA-RESUMO">Lido - Resenha</a></td>
     </tr>
     <tr>
       <td> 3/5 </td>
